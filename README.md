@@ -3,7 +3,7 @@
 <html lang="pl">
 <head>
     <meta charset="UTF-8">
-    <title>Moja strona</title>
+    <Moja strona
 </head>
 <body>
     <h1>Siema!</h1>
